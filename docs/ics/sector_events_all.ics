@@ -4,7 +4,7 @@ PRODID:-//SectorEventRadar//EN
 X-WR-CALNAME:Sector Event Radar
 BEGIN:VEVENT
 UID:macro:us:nfp:2026-12-04
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Employment Situation
 DTSTART:20261204T133000Z
 URL:https://www.bls.gov/schedule/news_release/empsit.htm
@@ -15,7 +15,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:fomc:2026-12-09
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] FOMC Rate Decision
 DTSTART:20261209T190000Z
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
@@ -26,7 +26,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:cpi:2026-12-10
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Consumer Price Index
 DTSTART:20261210T133000Z
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
@@ -37,7 +37,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2026-12-10
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Real Personal Consumption Expenditures by State and Real Pe
  rsonal Income by State\\\, 2025
 DTSTART:20261210T133000Z
@@ -50,7 +50,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:ppi:2026-12-15
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Producer Price Index
 DTSTART:20261215T133000Z
 URL:https://www.bls.gov/schedule/news_release/ppi.htm
@@ -61,7 +61,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2026-12-18
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2026-12-18
 DTSTART:20261218T210000Z
 DTEND:20261218T220000Z
@@ -72,7 +72,7 @@ X-SECTOR-TAGS:OPEX
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2026-12-23
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Third Estimate)\\\, Industries\\\, Corporate Profits\\
  \, State GDP\\\, and State Personal Income\\\, 3rd Quarter 2026
 DTSTART:20261223T133000Z
@@ -85,7 +85,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2026-12-23
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, November 2026
 DTSTART:20261223T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -97,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:micron-acquisition-of-psmc-s-tongluo-fab-00e5749:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] Micron Acquisition of PSMC's Tongluo Fab - Global DRAM Supp
  ly Impact
 DTSTART:20270101T000000Z
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:hbm-contract-prices-expected-to-surge-mu-cafe564:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] HBM Contract Prices Expected to Surge Multiples Higher in 2
  027
 DTSTART:20270101T000000Z
@@ -125,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:mature-node-price-increases-expected-due-d889942:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] Mature-node price increases expected due to foundry capacit
  y constraints
 DTSTART:20270101T000000Z
@@ -139,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:nvidia-nvl72-ai-rack-output-value-to-exc-24fc750:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] NVIDIA NVL72 AI rack output value to exceed US$710B
 DTSTART:20270101T000000Z
 URL:https://www.trendforce.com/presscenter/news/20260828-13204.html
@@ -152,7 +152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:nvidia-vr200-racks-increase-production-l-24fc750:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] NVIDIA VR200 racks increase production\; largest shipment p
  ortion in 2027
 DTSTART:20270101T000000Z
@@ -167,7 +167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:nand-flash-revenue-forecast-downgrade-fo-471f794:2027-01-0
  1
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] NAND Flash Revenue Forecast Downgrade for 2027
 DTSTART:20270101T000000Z
 URL:https://www.trendforce.com/presscenter/news/20261125-13321.html
@@ -179,9 +179,24 @@ CATEGORIES:shock
 X-SECTOR-TAGS:NAND\,memory\,flash
 END:VEVENT
 BEGIN:VEVENT
+UID:shock:global:2027-ai-server-shipment-growth-forecast-5dde370d:2027-01-0
+ 1
+DTSTAMP:20261204T105920Z
+SUMMARY:[SHOCK] 2027 AI server shipment growth forecast revised by TrendFor
+ ce
+DTSTART:20270101T000000Z
+URL:https://www.trendforce.com/presscenter/news/20261204-13338.html
+DESCRIPTION:Risk: 35/100 | Confidence: 0.50\nTags: AI\, GPUs\, data center\
+ , semiconductors\nSource: https://www.trendforce.com/presscenter/news/2026
+ 1204-13338.html\n---\nEvidence: YoY growth forecast for 2027 AI server shi
+ pments has been lowered from 36% to nearly 30%
+CATEGORIES:shock
+X-SECTOR-TAGS:AI\,GPUs\,data center\,semiconductors
+END:VEVENT
+BEGIN:VEVENT
 UID:shock:global:bis-comment-deadline-agency-information-72efaace:2027-01-0
  5
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] BIS Comment Deadline: Agency Information Collection Activit
  ies\; Submission to the Office of Management and Budget (OMB) for Review a
  nd Approval\; Comment Request\; Application Process To Waive t
@@ -203,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:bis-comment-deadline-agency-information-3cc88994:2027-01-0
  5
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] BIS Comment Deadline: Agency Information Collection Activit
  ies\; Submission to the Office of Management and Budget (OMB) for Review a
  nd Approval\; Comment Request\; Section 232 National Security 
@@ -224,7 +239,7 @@ X-SECTOR-TAGS:semiconductor\,regulation\,bis
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2027-01-15
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2027-01-15
 DTSTART:20270115T210000Z
 DTEND:20270115T220000Z
@@ -236,7 +251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:bis-comment-deadline-addressing-remote-a-1d0facc:2027-01-1
  9
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] BIS Comment Deadline: Addressing Remote Access to Advanced 
  Semiconductors
 DTSTART:20270119T000000Z
@@ -254,7 +269,7 @@ X-SECTOR-TAGS:semiconductor\,regulation\,bis
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:tsm:earnings:2027-01-21
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] TSM Earnings
 DTSTART:20270121T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: tsm\n---\nEvidence: FMP:
@@ -265,7 +280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shock:global:bis-comment-deadline-agency-information-a0379e4b:2027-01-2
  2
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[SHOCK] BIS Comment Deadline: Agency Information Collection Activit
  ies\; Submission to the Office of Management and Budget (OMB) for Review a
  nd Approval\; Comment Request\; Additional Protocol Report For
@@ -286,7 +301,7 @@ X-SECTOR-TAGS:semiconductor\,regulation\,bis
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:msft:earnings:2027-01-26
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] MSFT Earnings
 DTSTART:20270126T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: msft\n---\nEvidence: FMP
@@ -296,7 +311,7 @@ X-SECTOR-TAGS:msft
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:meta:earnings:2027-01-27
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] META Earnings
 DTSTART:20270127T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: meta\n---\nEvidence: FMP
@@ -306,7 +321,7 @@ X-SECTOR-TAGS:meta
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:msft:earnings:2027-01-27
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] MSFT Earnings
 DTSTART:20270127T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: msft\n---\nEvidence: FMP
@@ -316,7 +331,7 @@ X-SECTOR-TAGS:msft
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-01-28
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Advance Estimate)\\\, 4th Quarter and Year 2026
 DTSTART:20270128T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -327,7 +342,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-01-28
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, December 2026
 DTSTART:20270128T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -338,7 +353,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:amd:earnings:2027-02-02
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] AMD Earnings
 DTSTART:20270202T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: amd\n---\nEvidence: FMP:
@@ -348,7 +363,7 @@ X-SECTOR-TAGS:amd
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:googl:earnings:2027-02-03
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] GOOGL Earnings
 DTSTART:20270203T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: googl\n---\nEvidence: FM
@@ -358,7 +373,7 @@ X-SECTOR-TAGS:googl
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:amzn:earnings:2027-02-04
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] AMZN Earnings
 DTSTART:20270204T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: amzn\n---\nEvidence: FMP
@@ -368,7 +383,7 @@ X-SECTOR-TAGS:amzn
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2027-02-19
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2027-02-19
 DTSTART:20270219T210000Z
 DTEND:20270219T220000Z
@@ -379,7 +394,7 @@ X-SECTOR-TAGS:OPEX
 END:VEVENT
 BEGIN:VEVENT
 UID:bellwether:nvda:earnings:2027-02-24
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[BW] NVDA Earnings
 DTSTART:20270224T210000Z
 DESCRIPTION:Risk: 40/100 | Confidence: 0.90\nTags: nvda\n---\nEvidence: FMP
@@ -389,7 +404,7 @@ X-SECTOR-TAGS:nvda
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-02-25
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Second Estimate)\\\, 4th Quarter and Year 2026
 DTSTART:20270225T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -400,7 +415,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-02-25
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, January 2027
 DTSTART:20270225T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -411,7 +426,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2027-03-19
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2027-03-19
 DTSTART:20270319T200000Z
 DTEND:20270319T210000Z
@@ -422,7 +437,7 @@ X-SECTOR-TAGS:OPEX
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-03-31
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Third Estimate)\\\, Industries\\\, Corporate Profits\\
  \, State GDP\\\, and State Personal Income\\\, 4th Quarter and Year 2026
 DTSTART:20270331T123000Z
@@ -436,7 +451,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-03-31
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, February 2027
 DTSTART:20270331T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -447,7 +462,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2027-04-16
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2027-04-16
 DTSTART:20270416T200000Z
 DTEND:20270416T210000Z
@@ -458,7 +473,7 @@ X-SECTOR-TAGS:OPEX
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-04-29
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Advance Estimate)\\\, 1st Quarter 2027
 DTSTART:20270429T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -469,7 +484,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-04-29
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, March 2027
 DTSTART:20270429T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -480,7 +495,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:flows:us:opex:2027-05-21
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[FLOW] OPEX (US) 2027-05-21
 DTSTART:20270521T200000Z
 DTEND:20270521T210000Z
@@ -491,7 +506,7 @@ X-SECTOR-TAGS:OPEX
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-05-27
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] GDP (Second Estimate) and Corporate Profits\\\, 1st Quarter
   2027
 DTSTART:20270527T123000Z
@@ -504,7 +519,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-05-27
-DTSTAMP:20261203T212655Z
+DTSTAMP:20261204T105920Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, April 2027
 DTSTART:20270527T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
