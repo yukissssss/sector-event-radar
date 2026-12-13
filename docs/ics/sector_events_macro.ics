@@ -4,7 +4,7 @@ PRODID:-//SectorEventRadar//EN
 X-WR-CALNAME:SER - macro
 BEGIN:VEVENT
 UID:macro:us:ppi:2026-12-15
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Producer Price Index
 DTSTART:20261215T133000Z
 URL:https://www.bls.gov/schedule/news_release/ppi.htm
@@ -15,7 +15,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2026-12-23
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Third Estimate)\\\, Industries\\\, Corporate Profits\\
  \, State GDP\\\, and State Personal Income\\\, 3rd Quarter 2026
 DTSTART:20261223T133000Z
@@ -28,7 +28,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2026-12-23
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, November 2026
 DTSTART:20261223T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -39,7 +39,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-01-28
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Advance Estimate)\\\, 4th Quarter and Year 2026
 DTSTART:20270128T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -50,7 +50,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-01-28
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, December 2026
 DTSTART:20270128T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -61,7 +61,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-02-25
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Second Estimate)\\\, 4th Quarter and Year 2026
 DTSTART:20270225T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -72,7 +72,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-02-25
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, January 2027
 DTSTART:20270225T133000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -83,7 +83,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-03-31
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Third Estimate)\\\, Industries\\\, Corporate Profits\\
  \, State GDP\\\, and State Personal Income\\\, 4th Quarter and Year 2026
 DTSTART:20270331T123000Z
@@ -97,7 +97,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-03-31
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, February 2027
 DTSTART:20270331T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -108,7 +108,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-04-29
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Advance Estimate)\\\, 1st Quarter 2027
 DTSTART:20270429T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -119,7 +119,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-04-29
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, March 2027
 DTSTART:20270429T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
@@ -130,7 +130,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:gdp:2027-05-27
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] GDP (Second Estimate) and Corporate Profits\\\, 1st Quarter
   2027
 DTSTART:20270527T123000Z
@@ -143,7 +143,7 @@ CATEGORIES:macro
 END:VEVENT
 BEGIN:VEVENT
 UID:macro:us:pce:2027-05-27
-DTSTAMP:20261212T114733Z
+DTSTAMP:20261213T093306Z
 SUMMARY:[MACRO] Personal Income and Outlays\\\, April 2027
 DTSTART:20270527T123000Z
 URL:https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics
